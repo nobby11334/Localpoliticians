@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:25:04.387452+00:00",
+  "updatedAt": "2026-12-09T06:25:18.257113+00:00",
   "results": [
     {
       "electionId": "15218-mayor-2026-01-25",
@@ -140,6 +140,30 @@
       "personId": "03216-ca00f4e44ab1"
     },
     {
+      "electionId": "15208-mayor-2026-11-15",
+      "municipalityCode": "15208",
+      "electionDate": "2026-11-15",
+      "office": "mayor",
+      "candidateName": "宮崎悦男",
+      "result": "elected",
+      "sourceURL": "https://www.pref.niigata.lg.jp/site/senkyo/r8-senkyoichiran.html",
+      "publishedAt": "2026-10-16",
+      "uncontested": true,
+      "electionType": "mayor"
+    },
+    {
+      "electionId": "15217-mayor-2026-11-15",
+      "municipalityCode": "15217",
+      "electionDate": "2026-11-15",
+      "office": "mayor",
+      "candidateName": "城戸陽二",
+      "result": "elected",
+      "sourceURL": "https://www.pref.niigata.lg.jp/site/senkyo/r8-senkyoichiran.html",
+      "publishedAt": "2026-10-16",
+      "uncontested": true,
+      "electionType": "mayor"
+    },
+    {
       "electionId": "12230-mayor-2026-11-22",
       "municipalityCode": "12230",
       "electionDate": "2026-11-22",
@@ -162,6 +186,30 @@
       "sourceURL": "https://www.city.yachimata.lg.jp/uploaded/attachment/28757.pdf",
       "publishedAt": "2026-11-22",
       "uncontested": false
+    },
+    {
+      "electionId": "15206-mayor-2026-11-22",
+      "municipalityCode": "15206",
+      "electionDate": "2026-11-22",
+      "office": "mayor",
+      "candidateName": "二階堂馨",
+      "result": "elected",
+      "sourceURL": "https://www.pref.niigata.lg.jp/site/senkyo/r8-senkyoichiran.html",
+      "publishedAt": "2026-10-16",
+      "uncontested": true,
+      "electionType": "mayor"
+    },
+    {
+      "electionId": "15385-mayor-2026-11-22",
+      "municipalityCode": "15385",
+      "electionDate": "2026-11-22",
+      "office": "mayor",
+      "candidateName": "神田一秋",
+      "result": "elected",
+      "sourceURL": "https://www.pref.niigata.lg.jp/site/senkyo/r8-senkyoichiran.html",
+      "publishedAt": "2026-10-16",
+      "uncontested": true,
+      "electionType": "mayor"
     }
   ],
   "sources": []
